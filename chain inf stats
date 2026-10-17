@@ -23,10 +23,11 @@ RunService.RenderStepped:Connect(function(dt)
     local combatStamina = stats:FindFirstChild("CombatStamina")
     local clash = stats:FindFirstChild("ClashStrength")
 
-    if stamina then
-        stamina.Value = 100
-    end
+    --if stamina then
+        --stamina.Value = 100
+    --end
     if clash then
+        task.wait(0.4)
         clash.Value = 100
     end
 
